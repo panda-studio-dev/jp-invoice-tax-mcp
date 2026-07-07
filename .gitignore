@@ -1,0 +1,15 @@
+# 秘密情報は絶対にコミットしない
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+# ビルド/一時
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

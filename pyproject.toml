@@ -1,0 +1,31 @@
+[project]
+name = "jp-invoice-tax-mcp"
+version = "0.1.0"
+description = "日本の請求・税務ユーティリティ MCP サーバー（消費税/源泉徴収/適格請求書番号のチェックディジット検証/税率別区分集計/和暦西暦変換/請求書生成）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "panda studio" }]
+keywords = [
+  "mcp", "model-context-protocol", "invoice", "tax", "japan", "japanese",
+  "消費税", "源泉徴収", "インボイス", "適格請求書", "和暦",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Japanese",
+]
+dependencies = ["mcp>=1.0"]
+
+[project.scripts]
+jp-invoice-tax-mcp = "jp_invoice_tax_mcp:main"
+
+[project.urls]
+Homepage = "https://panda-hq-7af784ab.pages.dev"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+force-include = { "server.py" = "jp_invoice_tax_mcp/__init__.py" }
